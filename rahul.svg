@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="324" viewBox="0 0 1120 324">
+<title>Rahul Kumawat • PulseKV read path</title>
+<defs>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.2" fill="#264442"/></pattern>
+<linearGradient id="g"><stop stop-color="#0c1422"/><stop offset="1" stop-color="#092825"/></linearGradient>
+</defs>
+<rect width="1120" height="324" rx="22" fill="url(#g)"/>
+<rect x="552" width="560" height="324" fill="url(#dots)"/>
+<g font-family="Consolas,monospace" fill="#70f2b0" font-size="18">
+<text x="48" y="58" letter-spacing="2">&gt;_  @rahulkhowa</text>
+<g font-family="Arial,sans-serif">
+<text x="44" y="142" fill="#f7fafb" font-size="68" font-weight="700" letter-spacing="-3">Rahul Kumawat</text>
+<text x="48" y="196" font-size="27" font-weight="600">Backend systems &amp; AI infrastructure</text>
+<text x="48" y="266" font-size="21" fill="#c0d1df">Electrical Engineering  /  IIT (BHU) Varanasi</text>
+</g>
+<rect x="610" y="32" width="464" height="260" rx="15" stroke="#37605c" fill="#09151e"/>
+<circle cx="638" cy="62" r="6"/><text x="660" y="68" font-size="17" fill="#b4cacf">PulseKV  /  read path</text>
+<path d="M610 89H1074" stroke="#28404a"/>
+<text x="638" y="128" fill="#ffca7b">GET <tspan fill="#f1f6fb">profile:focus</tspan></text>
+<path d="M677 185H997" stroke="#70f2b0" stroke-width="2"/>
+<g fill="#12312e" stroke="#44796b">
+<rect x="638" y="162" width="84" height="46" rx="8"/><rect x="757" y="162" width="113" height="46" rx="8"/><rect x="905" y="162" width="140" height="46" rx="8"/>
+</g>
+<path d="M742 180l6 5-6 5M890 180l6 5-6 5" stroke="#70f2b0" stroke-width="2" fill="none"/>
+<g text-anchor="middle"><text x="680" y="191">TCP</text><text x="814" y="191">parser</text><text x="975" y="191">key store</text></g>
+<text x="638" y="258">↳ "system design"</text>
+<rect x="842" y="241" width="10" height="20" fill="#70f2b0"/>
+</g></svg>
